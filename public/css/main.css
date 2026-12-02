@@ -1,0 +1,230 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: #111113;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    border-radius: 16px;
+    background: #1B1B20;
+    box-shadow: 0 0px 20px rgba(0, 0, 0, 0.5);
+    padding: 40px;
+    max-width: 500px;
+    width: 90%;
+    border: 2px solid #33333A;
+    text-align: center;
+}
+
+header h1 {
+    background: linear-gradient(180deg, #FFD21F, #FF6B00, #FF2E00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: #FF6B00;
+    margin-bottom: 10px;
+    font-size: 2.5rem;
+    font-family: 'Bungee';
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.title-icon {
+    height: 1em;
+    width: 1em;
+}
+
+.ui-icon {
+    height: 1.2em;
+    vertical-align: middle;
+    margin-right: 5px;
+    width: 1.2em;
+}
+
+header p {
+    color: #B9ACD6;
+    margin-bottom: 40px;
+    font-size: 1.1rem;
+}
+
+.action-section {
+    margin-bottom: 30px;
+}
+
+.create-room,
+.join-room {
+    margin-bottom: 30px;
+}
+
+.create-room h2,
+.join-room h2 {
+    color: #FFF1D0;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+}
+
+.divider {
+    font-weight: bold;
+    color: #00D9FF;
+    position: relative;
+    margin: 10px 0;
+}
+
+
+
+
+
+.btn {
+    background: transparent;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: linear-gradient(180deg, #9B4DFF, #6520D9);
+    box-shadow: 0 0 20px #7B2CFF;
+    font-family: 'Bungee';
+
+}
+
+.btn-primary:hover {
+    background: #FF3CAC;
+    box-shadow: 0 0 20px #FF3CAC;
+}
+
+.btn-secondary {
+    font-family: 'Bungee';
+    background: linear-gradient(180deg, #00E5FF, #008CFF);
+    box-shadow: 0 0 20px #00D9FF;
+}
+
+.btn-secondary:hover {
+    background: #FFD21F;
+    box-shadow: 0 0 20px #FFD21F;
+    color: #1A1230;
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+#room-code-input {
+    padding: 15px;
+    border: 2px solid #33333A;
+    border-radius: 10px;
+    font-size: 1rem;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    width: 260px;
+    background: #111113;
+    color: #FFF1D0;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+#room-code-input::placeholder {
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    text-transform: none;
+    color: #B9ACD6;
+    opacity: 0.7;
+}
+
+#room-code-input:focus {
+    outline: none;
+    border-color: #00D9FF;
+    box-shadow: 0 0 20px #00D9FF;
+}
+
+.error {
+    background: #2A1520;
+    color: #FF6B6B;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 20px;
+    border-left: 4px solid #FF6B6B;
+}
+
+.loading {
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.spinner {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #7B2CFF;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 30px 20px;
+    }
+
+    .create-room .btn {
+        width: 100%;
+    }
+
+    .input-group {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #room-code-input {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+
+    .input-group .btn {
+        width: 100%;
+    }
+}
